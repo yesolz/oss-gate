@@ -19,7 +19,7 @@ dependencies = [
 dev = ["pip-audit", "ruff"]
 
 [tool.uv]
-constraint-dependencies = ["filelock>=4.2.1"]
+constraint-dependencies = ["filelock>=4.4.2"]
 
 [tool.ruff]
 line-length = 120
